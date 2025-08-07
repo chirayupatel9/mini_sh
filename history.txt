@@ -1,0 +1,24 @@
+#V2
+ls
+pwd
+ls
+cargo
+cargo run
+sudo
+ls
+ls | grep rs
+ls | grep .rs
+ls
+ls src
+cd ..
+cd mini_sh
+ls
+echo Hello World | wc
+cd ..
+ls
+echo Hello World | wc
+sudo
+cd src\\
+cd ..
+clear
+cls
